@@ -1,0 +1,161 @@
+/* Configuración General */
+body {
+    background: radial-gradient(circle, #2c3e50, #000000);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #d4af37;
+    text-align: center;
+    width: 85%;
+    max-width: 400px;
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #d4af37;
+    background: transparent;
+    color: white;
+    margin-bottom: 15px;
+    text-align: center;
+    outline: none;
+}
+
+button {
+    background: linear-gradient(45deg, #d4af37, #f7e08a);
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    font-size: 1rem;
+}
+
+.hidden { display: none !important; }
+
+#personalizedGreeting { 
+    color: #d4af37; 
+    font-size: 2.2rem; 
+    text-shadow: 0 0 10px rgba(212,175,55,0.5); 
+}
+
+.gift-icon { 
+    font-size: 80px; 
+    cursor: pointer; 
+    margin: 20px 0; 
+    display: inline-block; 
+    animation: pulse 1.5s infinite; 
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* --- ESTILOS DEL MODAL Y SLIDER (MÁS GRANDE) --- */
+
+.modal {
+    position: fixed;
+    top: 0; left: 0; 
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-content {
+    background: #111;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    width: 95%; /* Ocupa casi todo el ancho en móviles */
+    max-width: 800px; /* Tamaño máximo en PC */
+    border: 1px solid #333;
+}
+
+.slider { 
+    position: relative; 
+    overflow: hidden; 
+    border-radius: 8px;
+    width: 100%;
+}
+
+.slide { display: none; }
+
+.slide img { 
+    width: 100%; 
+    height: auto; 
+    max-height: 80vh; /* La foto ocupará hasta el 80% de la altura de la pantalla */
+    object-fit: contain; /* Para que la foto no se corte y se vea completa */
+    display: block;
+}
+
+/* Botones de navegación del Slider */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 5px;
+    user-select: none;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.next { right: 5px; }
+.prev { left: 5px; }
+
+.prev:hover, .next:hover {
+    background: #d4af37;
+    color: black;
+}
+
+.fade { animation: fadeEffect 0.6s; }
+@keyframes fadeEffect { 
+    from {opacity: 0.4} 
+    to {opacity: 1} 
+}
+
+.close { 
+    position: absolute; 
+    top: -50px; 
+    right: 0; 
+    color: white; 
+    font-size: 45px; 
+    cursor: pointer; 
+}
+
+footer { 
+    position: fixed; 
+    bottom: 20px; 
+    font-size: 0.85rem; 
+    opacity: 0.8; 
+    color: #d4af37; 
+    width: 100%; 
+    text-align: center; 
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Año Nuevo 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div id="input-section">
+            <div class="icon-header">🥂</div>
+            <h1>Fin de Año 2025</h1>
+            <p>Introduce tu nombre para brindar:</p>
+            <input type="text" id="userName" placeholder="Nombre aquí..." autocomplete="off">
+            <button id="btnMagic">Entrar a la fiesta</button>
+        </div>
+
+        <div id="messageContainer" class="hidden">
+            <div class="stars">✨ ✨ ✨</div>
+            <h2 id="personalizedGreeting"></h2>
+            <p class="wish-text"></p>
+            
+            <div id="giftButton" class="gift-icon">🎁</div>
+            <p class="tap-hint">(Toca el regalo para ver nuestros momentos)</p>
+        </div>
+    </div>
+
+    <div id="photoModal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <div class="slider">
+                <div class="slide fade"><img src="/images/1.jpeg"></div>
+                <div class="slide fade"><img src="/images/2.jpeg"></div>
+                <div class="slide fade"><img src="/images/3.jpeg"></div>
+                <div class="slide fade"><img src="/images/4.jpeg"></div>
+                <div class="slide fade"><img src="/images/5.jpeg"></div>
+                <div class="slide fade"><img src="/images/6.jpeg"></div>
+                <div class="slide fade"><img src="/images/7.jpeg"></div>
+                <div class="slide fade"><img src="/images/8.jpeg"></div>
+
+                <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+                <a class="next" onclick="changeSlide(1)">&#10095;</a>
+            </div>
+            <div class="modal-footer">🥂 Por un 2026 increíble 🥂</div>
+        </div>
+    </div>
+
+    <footer>Desarrollado por: <strong>Oscar Mangut</strong></footer>
+
+    <audio id="carol" src="/music/we-wish-you-a-merry-christmas.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
